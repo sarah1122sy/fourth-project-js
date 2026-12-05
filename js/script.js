@@ -235,6 +235,10 @@ function removeFromCart(id) {
 
 
 function toggleWishlist(id) {
+ if (!localStorage.getItem("firstname")) {
+        window.location = "login.html";
+        return;
+    }
 
     let existingItem = wishlist.find(item => item.id === id);
 
