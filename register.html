@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="css/style_login.css" />
+    <link rel="stylesheet" href="css/all.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class=" bg-[#f3ede8] "> <!--#e6ded5   #f3ede8-->
+    <!-- Navbar -->
+    <nav class="bg-[#fbf7f4] shadow-lg fixed w-full z-50 top-0 ">
+        <div class="text-center w-[75%] mx-auto lg:py-4">
+            <div class="capitalize space-x-5">
+                <div class=" flex items-center">
+                    <img src="Images/252525.png" alt="" class="w-12 h-16">
+                    <img src="Images/25252525.png" alt="" class="w-28 h-12">
+                </div>
+                <!-- <div class="hidden md:flex justify-between items-center space-x-8 text-lg text-[#5a8047] ">
+                    <a href="#" class="hover:text-[#8b4513] transition font-medium">Home</a>
+                    <a href="#" class=" hover:text-[#8b4513] transition font-medium">collections</a>
+                    <a href="#" class="hover:text-[#8b4513] transition font-medium">our story</a>
+                    <a href="#" class=" hover:text-[#8b4513] transition font-medium">Our craft</a>
+                    <a href="#" class=" hover:text-[#8b4513] transition font-medium">Contact</a>
+                </div> -->
+            </div>
+        </div>
+    </nav>
+    <div class="mt-40 mx-auto px-6 py-4 text-[14px]">
+        <div
+            class=" space-y-3 flex flex-col justify-start text-[#9e8261c4] shadow-xl px-8 py-[24px] rounded-xl w-[50%] mx-auto bg-gradient-to-br from-[#a38765a8]/25 via-white/70 to-[#eee5de]/80">
+            <!--  -->
+
+            <div class=" flex items-center gap-4">
+                <h3 class=" uppercase tracking-[6px] text-[#8b4513] text-sm ">
+                    Sign Up
+                </h3>
+                <div class=" w-[10%] h-[1px] bg-[#97744a]"></div>
+            </div>
+
+            <h2 class="capitalize text-4xl text-[#8b4513] ">
+                Join us today!
+            </h2>
+            <p> We’re excited to have you on board
+            </p>
+            <form action="" class="space-y-6 text-[#73522a]">
+                <div class="flex justify-between items-center">
+                    <i
+                        class="fas fa-user text-[#9e8261c4] text-[20px]  leading-6 "></i>
+                    <input type="text" placeholder="First Name" id="first-name"
+                        class="mx-3 text-[14px] py-2 px-4 w-[45%] rounded-xl bg-transparent border-2 border-gray-300 focus:ring-2 ring-[#5a8047] focus:border-transparent focus:outline-none">
+                    
+                    <input type="text" placeholder="Last name" id="last-name"
+                        class=" text-[14px] py-2 px-4 w-[45%] rounded-xl bg-transparent border-2 border-gray-300 focus:ring-2 ring-[#5a8047] focus:border-transparent focus:outline-none">
+          
+                </div>
+             <div class="flex justify-between items-center"><i
+                        class="far fa-envelope text-[#9e8261c4] text-[20px] py-2 leading-6 "></i>
+                    <input type="email" placeholder="Enter your email" id="email"
+                        class="ml-5 text-[14px] py-2 px-4 w-full rounded-xl bg-transparent border-2 border-gray-300 focus:ring-2 ring-[#5a8047] focus:border-transparent focus:outline-none">
+                    
+                </div>
+
+                <div class="flex justify-between items-center"><i
+                        class="fas fa-lock text-[#9e8261c4] text-[20px] py-2 leading-6 "></i>
+                    <input type="password" placeholder="Enter your password" id="password"
+                        class="ml-5 text-[14px] py-2 px-4 w-full rounded-xl bg-transparent border-2 border-gray-300 focus:ring-2 ring-[#5a8047] focus:border-transparent focus:outline-none">
+                    
+                </div>
+                
+                
+
+                <button id="sign-up"
+                   class="w-full bg-[#9e8261c4] text-[#fbf7f4] text-[18px] py-1 rounded-xl capitalize tracking-[2px] hover:bg-[#97744a]  hover:tracking-[6px] transition-all duration-300 shadow-md hover:shadow-xl font-medium ">
+                    Register
+                    <i class="fas fa-long-arrow-alt-right m-2"></i>
+                </button>
+                <p class="mx-2 text-[#9e8261c4]">Already have an account? <a href="login.html" class="text-[#5a8047] font-medium hover:underline">Login</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="js/register.js"></script>
+</body>
+
+</html>

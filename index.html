@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title></title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class=" bg-[#f3ede8] ">
+
+    <!-- Navbar -->
+    <nav class="bg-[#fbf7f4] shadow-lg fixed w-full z-50 top-0 ">
+        <div class="text-center mx-auto px-4 lg:pl-12 pr-6 py-3">
+            <div class="flex justify-between items-center capitalize space-x-5">
+                <div class="flex items-center" onclick="home()">
+                    <img src="Images/252525.png" alt="" class="w-12 h-16">
+                    <img src="Images/25252525.png" alt="" class="w-28 h-12">
+                </div>
+                <ul class=" flex gap-1" id="links">
+                    <!-- #6B7D62 -->
+                    <li> <a href="login.html"
+                            class=" bg-[#b49f86] text-[#fbf7f4] px-5 py-3 rounded-2xl capitalize hover:bg-[#97744a] transition-all duration-300 shadow-md hover:shadow-xl font-medium ">
+                            Login</a></li>
+                    <li> <a href="register.html"
+                            class="bg-[#5a8047d4] text-[#fbf7f4] px-5 py-3 rounded-2xl capitalize hover:bg-[#5a8047] transition-all duration-300 shadow-md hover:shadow-xl font-medium ">
+                            Register</a></li>
+                </ul>
+                <ul class=" flex" id="user-info">
+                    <li><a href="" id="user"></a></li>
+                    <li class="shopping-cart">
+                        <i class="fas fa-shopping-cart "></i>
+                        <span id="badge"></span>
+                        <div class="cart-items ">
+                            <div class="flex flex-col gap-2">
+
+                            </div>
+                            <div class="flex justify-between items-center mb-4">
+
+                                <h5 class="text-lg font-bold text-[#8b4513]">
+                                    Total Price:
+                                </h5>
+
+                                <p id="cartTotal" class="text-xl font-bold text-[#5D1918]">
+                                    $0
+                                </p>
+
+                            </div>
+                            <a href="cart.html">View Cart</a>
+
+                        </div>
+
+                    </li>
+                    <li>
+                        <a href="#" id="logout"
+                            class=" bg-transparent text-red-900 px-5 py-3 rounded-2xl capitalize hover:bg-red-900 hover:text-white transition-all duration-300 shadow-md hover:shadow-xl font-medium ">
+                            logout</a>
+                    </li>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section>
+        <div class="mt-32 mb-8 mx-auto w-[75%]">
+
+            <div class="flex flex-col sm:flex-row flex-wrap items-stretch gap-4">
+
+                <div class="w-full sm:w-[250px] shrink-0">
+                    <select name="" id="searchType" class="form-control px-4 py-3 w-full rounded-lg">
+                        <option value="category">Search By Category</option>
+                        <option value="name" selected>Search By Product Name</option>
+                    </select>
+                </div>
+
+                <div class="flex-1 min-w-[180px]">
+                    <input type="text" id="searchBox" class="form-control w-full rounded-lg px-4 py-3"
+                        placeholder="Search..." onkeyup="searchProducts()">
+                </div>
+
+                <div class="w-full sm:w-24 shrink-0">
+                    <button
+                        class="form-control w-full px-4 py-3 rounded-2xl border-2 border-[#5a8047] text-[#5a8047] hover:bg-[#5a8047] hover:text-white"
+                        onclick="searchProducts()">
+                        Search
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="my-8 mx-auto w-[75%]">
+            <div
+                class="products grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] lg:grid-cols-3 gap-6 items-stretch auto-rows-fr">
+
+                <!-- 1 -->
+
+
+            </div>
+
+        </div>
+    </section>
+    <script src="js/user.js"></script>
+
+    <script src="js/script.js"></script>
+    <!-- <script src="js/cart.js"></script> -->
+
+</body>
+
+</html>

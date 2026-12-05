@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style_login.css" />
+    <link rel="stylesheet" href="css/all.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class=" bg-[#f3ede8] "> <!--#e6ded5   #f3ede8-->
+    <!-- Navbar -->
+    <nav class="bg-[#fbf7f4] shadow-lg fixed w-full z-50 top-0 ">
+        <div class="text-center w-[75%] mx-auto lg:py-4">
+            <div class="capitalize space-x-5">
+                <div class=" flex items-center">
+                    <img src="Images/252525.png" alt="" class="w-12 h-16">
+                    <img src="Images/25252525.png" alt="" class="w-28 h-12">
+                </div>
+                <!-- <div class="hidden md:flex justify-between items-center space-x-8 text-lg text-[#5a8047] ">
+                    <a href="#" class="hover:text-[#8b4513] transition font-medium">Home</a>
+                    <a href="#" class=" hover:text-[#8b4513] transition font-medium">collections</a>
+                    <a href="#" class="hover:text-[#8b4513] transition font-medium">our story</a>
+                    <a href="#" class=" hover:text-[#8b4513] transition font-medium">Our craft</a>
+                    <a href="#" class=" hover:text-[#8b4513] transition font-medium">Contact</a>
+                </div> -->
+            </div>
+        </div>
+    </nav>
+    <div class="mt-40 mx-auto px-6 py-4 text-[14px]">
+        <div
+            class=" space-y-3 flex flex-col justify-start text-[#9e8261c4] shadow-xl px-8 py-[24px] rounded-xl w-[50%] mx-auto bg-gradient-to-br from-[#a38765a8]/25 via-white/70 to-[#eee5de]/80">
+            <!--  -->
+
+            <div class=" flex items-center gap-4">
+                <h3 class=" uppercase tracking-[6px] text-[#8b4513] text-sm ">
+                    Login
+                </h3>
+                <div class=" w-[10%] h-[1px] bg-[#97744a]"></div>
+            </div>
+
+            <h2 class="capitalize text-4xl text-[#8b4513] ">
+                Welcome back!
+            </h2>
+            <p> Log in and pick up where you left off..
+            </p>
+            <form action="" class="space-y-6 text-[#73522a]">
+                <div class="relative">
+                    <input type="email" id="email" placeholder="Enter your email"
+                        class=" text-[14px] py-3 px-16 w-full rounded-xl bg-transparent border-2 border-gray-300 focus:ring-2 ring-[#5a8047] focus:border-transparent focus:outline-none">
+                    <i
+                        class="far fa-envelope absolute top-0 left-0 z-10 text-[#9e8261c4] text-[20px] py-3 px-6 leading-6 "></i>
+                </div>
+                <div class="relative"><input type="password" id="password" placeholder="Enter your password"
+                        class=" text-[14px] py-3 px-16 w-full rounded-xl bg-transparent border-2 border-gray-300 focus:ring-2 ring-[#5a8047] focus:border-transparent focus:outline-none">
+                    <i
+                        class="fas fa-lock absolute top-0 left-0 z-10 text-[#9e8261c4] text-[20px] py-3 px-6 leading-6"></i>
+                </div>
+                <input type="checkbox" class="ml-3"> <span class="text-[#5a8047] ml-1"> Remember me</span>
+
+                <a href="#" onclick="login()"
+                    class="block text-center w-full bg-[#9e8261c4] text-[#fbf7f4] text-[18px] py-1 rounded-xl capitalize tracking-[2px] hover:bg-[#97744a]  hover:tracking-[6px] transition-all duration-300 shadow-md hover:shadow-xl font-medium ">
+                    login
+                    <i class="fas fa-long-arrow-alt-right m-2"></i>
+            </a>
+                <p class="mx-2 text-[#9e8261c4]">Don't have an account? <a href="register.html" class="text-[#5a8047] font-medium hover:underline">Register</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="js/login.js"></script>
+</body>
+
+</html>
