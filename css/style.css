@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    /* font-family: 'Comic Neue', cursive; */
+}
+.fa-shopping-cart {
+    transition: 1s;
+}
+
+.fa-shopping-cart:hover {
+    transform: translate(0, -30%);
+    transition: 1s;
+}
+
+#user-info {
+    display: none;
+}
+
+#user-info li {
+    margin: 0px 10px;
+    position: relative;
+}
+
+#user-info li #badge {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    border-radius: 50%;
+    top: -10px;
+    right: -10px;
+    font-size: 13px;
+    line-height: 18px;
+    display: none;
+}
+
+#user-info li i {
+    font-size: 25px;
+    color: #5a8047;
+    cursor: pointer;
+}
+
+/* .description{
+    display: none;
+} */
+.item {
+    transition: 1s;
+}
+
+.item:hover {
+    transform: translate(0, -10px);
+    transition: 1s;
+}
+
+.cart-items {
+    position: absolute;
+    width: 250px;
+    transform: translate(-35%, 0);
+    background-color: rgb(251 247 244);
+    top: 40px;
+    padding: 20px 10px;
+    display: none;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px .2rem rgba(90, 128, 71, 0.5);
+    margin-bottom: 10px;
+    z-index: 10000;
+    max-height: 80vh;
+    overflow:auto;
+
+}
+
+.item-card {
+    padding: 10px 6px;
+    background-color: rgb(243, 226, 214);
+    border-radius: 5px;
+
+}
+
+.btn:active {
+    box-shadow: none;
+}
+
+.cart-items a {
+    display: block;
+    margin: 20px 0 15px 0;
+    background-color: rgb(90, 128, 71);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 5px;
+    /* width:150px;
+    transform: translate(-40%,0);
+    background-color: red; */
+
+}
+
+
+.form-control:focus {
+    color: #495057;
+    background-color: #fff;
+    /* border-color: #80bdff; */
+    border-color: rgb(90, 128, 71);
+    outline: 0;
+    box-shadow: 0 0 0 .2rem rgba(90, 128, 71, .25);
+}
+
+.add {
+    background-color: #5a8047d4;
+    color: white;
+
+}
+
+.remove {
+    background-color: red;
+    color: white;
+}
+.favorite-title{
+    position: relative;
+    font-size: 40px;
+}
+.favorite-title:after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 30%;
+    height: 2px;
+    background-color: #7f1d1d;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+.favorite-title:hover:after {
+    width: 50%;
+    transform: translateX(-50%);
+}
+
+
+.order-summary {
+    transition: all 0.3s ease;
+}
+
+.order-summary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(93, 25, 24, 0.12);
+}
+
+.item:hover {
+    border: 2px solid #7f1d1d;
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
