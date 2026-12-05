@@ -1,89 +1,108 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <title></title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/all.css" />
     <script src="https://cdn.tailwindcss.com"></script>
-
 </head>
 
-<body class=" bg-[#f3ede8] ">
+<body class="bg-[#f3ede8]">
 
     <!-- Navbar -->
-    <nav class="bg-[#fbf7f4] shadow-lg fixed w-full z-50 top-0 ">
-        <div class="text-center mx-auto px-4 lg:pl-12 pr-6 py-3">
-            <div class="flex justify-between items-center capitalize space-x-5">
-                <div class="flex items-center" onclick="home()">
-                    <img src="images/252525.png" alt="" class="w-12 h-16">
-                    <img src="images/25252525.png" alt="" class="w-28 h-12">
+    <nav class="bg-[#fbf7f4] shadow-lg fixed w-full z-50 top-0">
+        <div class="mx-auto px-3 sm:px-5 lg:px-12 py-2 sm:py-3">
+
+            <div class="flex justify-between items-center gap-2">
+
+                <div class="flex items-center shrink-0 cursor-pointer" onclick="home()">
+                    <img src="images/252525.png" alt="" class="w-8 h-11 sm:w-12 sm:h-16">
+                    <img src="images/25252525.png" alt="" class="w-20 h-9 sm:w-28 sm:h-12">
                 </div>
-                <ul class=" flex gap-1" id="links">
-                    <!-- #6B7D62 -->
-                    <li> <a href="login.html"
-                            class=" bg-[#b49f86] text-[#fbf7f4] px-5 py-3 rounded-2xl capitalize hover:bg-[#97744a] transition-all duration-300 shadow-md hover:shadow-xl font-medium ">
-                            Login</a></li>
-                    <li> <a href="register.html"
-                            class="bg-[#5a8047d4] text-[#fbf7f4] px-5 py-3 rounded-2xl capitalize hover:bg-[#5a8047] transition-all duration-300 shadow-md hover:shadow-xl font-medium ">
-                            Register</a></li>
+
+                <ul class="flex items-center gap-2 sm:gap-3" id="links">
+                    <li>
+                        <a href="login.html"
+                            class="bg-[#b49f86] text-[#fbf7f4] px-3 sm:px-5 py-2 sm:py-3 rounded-xl sm:rounded-2xl capitalize hover:bg-[#97744a] transition-all duration-300 shadow-md text-xs sm:text-base font-medium">
+                            Login
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="register.html"
+                            class="bg-[#5a8047d4] text-[#fbf7f4] px-3 sm:px-5 py-2 sm:py-3 rounded-xl sm:rounded-2xl capitalize hover:bg-[#5a8047] transition-all duration-300 shadow-md text-xs sm:text-base font-medium">
+                            Register
+                        </a>
+                    </li>
                 </ul>
-                <ul class=" flex" id="user-info">
-                    <li><a href="" id="user"></a></li>
-                    <li class="shopping-cart">
-                        <i class="fas fa-shopping-cart "></i>
+
+                <ul class="flex items-center gap-2 sm:gap-4" id="user-info">
+
+                    <li>
+                        <a href="" id="user" class="text-xs sm:text-base"></a>
+                    </li>
+
+                    <li class="shopping-cart relative">
+                        <i class="fas fa-shopping-cart text-base sm:text-xl"></i>
                         <span id="badge"></span>
-                        <div class="cart-items ">
-                            <div class="flex flex-col gap-2">
 
-                            </div>
-                            <div class="flex justify-between items-center mb-4">
+                        <div class="cart-items">
+                            <div class="flex flex-col gap-2"></div>
 
-                                <h5 class="text-lg font-bold text-[#8b4513]">
+                            <div class="flex justify-between items-center mb-4 gap-3">
+                                <h5 class="text-sm sm:text-lg font-bold text-[#8b4513]">
                                     Total Price:
                                 </h5>
 
-                                <p id="cartTotal" class="text-xl font-bold text-[#5D1918]">
+                                <p id="cartTotal" class="text-base sm:text-xl font-bold text-[#5D1918]">
                                     $0
                                 </p>
-
                             </div>
+
                             <a href="cart.html">View Cart</a>
-
                         </div>
-
                     </li>
+
                     <li>
                         <a href="#" id="logout"
-                            class=" bg-transparent text-red-900 px-5 py-3 rounded-2xl capitalize hover:bg-red-900 hover:text-white transition-all duration-300 shadow-md hover:shadow-xl font-medium ">
-                            logout</a>
+                            class="bg-transparent text-red-900 px-2 sm:px-5 py-2 sm:py-3 rounded-xl sm:rounded-2xl capitalize hover:bg-red-900 hover:text-white transition-all duration-300 shadow-md text-xs sm:text-base font-medium">
+                            Logout
+                        </a>
                     </li>
-                    </li>
+
                 </ul>
+
             </div>
         </div>
     </nav>
 
+    <!-- Search Section -->
     <section>
-        <div class="mt-32 mb-8 mx-auto w-[75%]">
+        <div class="mt-24 sm:mt-32 mb-6 sm:mb-8 mx-auto w-[92%] sm:w-[85%] lg:w-[75%]">
 
-            <div class="flex flex-col sm:flex-row flex-wrap items-stretch gap-4">
+            <div class="flex flex-col sm:flex-row flex-wrap items-stretch gap-3 sm:gap-4">
 
-                <div class="w-full sm:w-[250px] shrink-0">
-                    <select name="" id="searchType" class="form-control px-4 py-3 w-full rounded-lg">
+                <div class="w-full sm:w-[220px] lg:w-[250px] shrink-0">
+                    <select name="" id="searchType"
+                        class="form-control px-3 sm:px-4 py-2.5 sm:py-3 w-full rounded-lg text-sm sm:text-base">
                         <option value="category">Search By Category</option>
                         <option value="name" selected>Search By Product Name</option>
                     </select>
                 </div>
 
-                <div class="flex-1 min-w-[180px]">
-                    <input type="text" id="searchBox" class="form-control w-full rounded-lg px-4 py-3"
+                <div class="flex-1 min-w-0">
+                    <input type="text" id="searchBox"
+                        class="form-control w-full rounded-lg px-3 sm:px-4 py-2.5 sm:py-3 text-sm sm:text-base"
                         placeholder="Search..." onkeyup="searchProducts()">
                 </div>
 
-                <div class="w-full sm:w-24 shrink-0">
+                <div class="w-full sm:w-20 lg:w-24 shrink-0">
                     <button
-                        class="form-control w-full px-4 py-3 rounded-2xl border-2 border-[#5a8047] text-[#5a8047] hover:bg-[#5a8047] hover:text-white"
+                        class="form-control w-full px-4 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl border-2 border-[#5a8047] text-[#5a8047] hover:bg-[#5a8047] hover:text-white transition-all duration-300 text-sm sm:text-base"
                         onclick="searchProducts()">
                         Search
                     </button>
@@ -92,23 +111,22 @@
             </div>
         </div>
     </section>
+
+    <!-- Products Section -->
     <section>
-        <div class="my-8 mx-auto w-[75%]">
-            <div
-                class="products grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] lg:grid-cols-3 gap-6 items-stretch auto-rows-fr">
+        <div class="my-6 sm:my-8 mx-auto w-[92%] sm:w-[85%] lg:w-[75%]">
 
-                <!-- 1 -->
+            <div class="products grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 items-stretch auto-rows-fr">
 
+                <!-- Products -->
 
             </div>
 
         </div>
     </section>
-    <script src="js/user.js"></script>
 
+    <script src="js/user.js"></script>
     <script src="js/script.js"></script>
-    <!-- <script src="js/cart.js"></script> -->
 
 </body>
-
 </html>
