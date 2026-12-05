@@ -20,3 +20,7 @@ register_btn.addEventListener ("click" , function (e){
         } , 1500)
     }
 })
+
+function home(){
+      window.location.href = 'index.html';
+}

@@ -12,3 +12,6 @@ console.log(emailStor)
         alert('Invalid email or password.');
     }
 }
+function home(){
+      window.location.href = 'index.html';
+}
