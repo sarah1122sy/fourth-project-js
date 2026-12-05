@@ -329,3 +329,6 @@ function removeFromCart(id) {
 
 }
 // drawCartProducts(addedItem)
+function home(){
+      window.location.href = 'index.html';
+}
